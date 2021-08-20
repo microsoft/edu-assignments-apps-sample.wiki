@@ -34,7 +34,7 @@ Your developer tenant (Ring 3.6) is now enabled with the ability to add Apps to 
 ## Known issues
 The below issues are shared for your awareness:
 
-•	**Closing Stage View **- We open the Assignment in Teams Stage View. The current version will open the Stage View in a Teams Window, and when closed the student will have to select the Assignments again. We are rolling out a new Stage View functionality that will take the student back to the Assignment View to turn in the assignments.
+•	**Closing Stage View** - We open the Assignment in Teams Stage View. The current version will open the Stage View in a Teams Window, and when closed the student will have to select the Assignments again. We are rolling out a new Stage View functionality that will take the student back to the Assignment View to turn in the assignments.
 
 •	**Device Approval** - If your app needs to use a Microphone or Camera, and you are testing this in the Web Version of Teams, you are currently not able to approve the access to those tools. We are rolling out a device approval for Stage View.
 
