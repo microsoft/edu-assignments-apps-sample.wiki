@@ -30,7 +30,7 @@ App Category in Manifest
 ## Stage View
 When the application is launched from Assignments, it is launched in a new feature called Stage View. Stage View is a new UI component, which allows you to render the content that is opened in full screen in Teams. You can test your application in Stage view following the steps here [Tabs link unfurling and Stage View - Teams | Microsoft Docs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/tabs-link-unfurling)
 
-`**Tip**: You can use the Excel Workbook here [https://aka.ms/StageViewURL](https://aka.ms/StageViewURL) to generate a URL to quickly test your app in Stage View using your appid, contentURL and WebURL. ` 
+`Tip: You can use the Excel Workbook here [https://aka.ms/StageViewURL](https://aka.ms/StageViewURL) to generate a URL to quickly test your app in Stage View using your appid, contentURL and WebURL. ` 
 
 ## Best Experience 
 To maximize the best user experience, this is what you need to do: 
@@ -38,7 +38,7 @@ To maximize the best user experience, this is what you need to do:
 Support SSO 
 > Support [an authentication flow](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/how-to/authentication/auth-flow-tab?view=msteams-client-js-latest) for the application to allow for quick configuration for the educators creating the Assignment App and easy use for the Student using the Application inside Assignments. 
 
-`**Note**: You need to support JavaScript 1.9 or newer in order to use SSO with Assignments.`
+`Note: You need to support JavaScript 1.9 or newer in order to use SSO with Assignments.`
 
 Support content selection in App Setup 
 * When a teacher shares content with students to use, the educator selects a single quiz or piece of content to share. So instead of sharing a dashboard of quizzes, move to a model where a single quiz or content is selected. 
