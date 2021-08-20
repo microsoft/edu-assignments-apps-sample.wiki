@@ -11,13 +11,20 @@ The GA date for Apps in Assignments has been pushed out. We anticipate September
 Your developer tenant (Ring 3.6) is now enabled with the ability to add Apps to Assignments, you can attach the app by
 
 1. Open up Teams (as a Teacher)
-![](documentation/login-teacher.png)
 
-2. Select the Class Teams
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/login-teacher.PNG)
+
+2. Select the team
+
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/class-teams.PNG)
 
 3. Open Up Assignments, Create new Assignments
 
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/create-assignment.PNG)
+
 4. In the Assignments Detail Pane, there is ...More button that will launch the App Store for app selection
+
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/more.PNG)
 
 
 ## Known issues
