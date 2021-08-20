@@ -18,7 +18,7 @@ Your developer tenant (Ring 3.6) is now enabled with the ability to add Apps to 
 
 ![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/class-teams.PNG)
 
-3. Open Up Assignments, Create new Assignments
+3. Open Up Assignments, Create new Assignment
 
 ![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/create-assignment.PNG)
 
