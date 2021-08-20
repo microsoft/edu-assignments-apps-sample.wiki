@@ -26,5 +26,9 @@ Your developer tenant (Ring 3.6) is now enabled with the ability to add Apps to 
 
 ![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/more.PNG)
 
+5. App Store
+
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/choose-app.PNG)
+
 
 ## Known issues
