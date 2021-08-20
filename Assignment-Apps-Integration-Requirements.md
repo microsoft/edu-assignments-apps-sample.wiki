@@ -29,6 +29,8 @@ Manifest Support
 App Category in Manifest 
 * The app categories that the App is published under, must include "Learning and Training" (Previously known as "Training and Tutorials").
 
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/category.PNG)
+
 ## Stage View
 When the application is launched from Assignments, it is launched in a new feature called Stage View. Stage View is a new UI component, which allows you to render the content that is opened in full screen in Teams. You can test your application in Stage view following the steps here [Tabs link unfurling and Stage View - Teams | Microsoft Docs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/tabs-link-unfurling)
 
