@@ -48,3 +48,19 @@ Support content selection in App Setup
 Loading Indicator 
 * If the main content of the page takes some time to load, consider using the Teams Loading Indicator to provide the user feedback. [Show a native loading indicator - Create a content page - Teams | Microsoft Docs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/how-to/create-tab-pages/content-page#show-a-native-loading-indicator) 
 
+
+## Immersive Reader 
+* Inclusively designed to help people of all abilities with reading. 
+* Dyslexia, ADHD, emerging readers, non-native speakers, visual impairments 
+* Already used in Word, OneNote, Teams, Outlook, Forms, Flipgrid and Office Lens.  Today, Immersive Reader is empowering more than 35 million people 
+* [https://aka.ms/ImmersiveReaderforPartners](https://aka.ms/ImmersiveReaderforPartners).
+
+Developer Tips 
+* Developer Environment: Using your Microsoft Partner Network (MPN) ID ([sign up here](https://partner.microsoft.com/en-US/) if you don’t have one), use the tool [here](https://cdx.transform.microsoft.com/) to create a EDU Developer Environment: 
+`CDX > "My Environments" tab > Create Tenant button > Microsoft Education Demo Content `
+* Demo Tenant Creation [guide here](https://docs.microsoft.com/en-US/partner-center/mpn-demos).  
+
+Other helpful resources:  
+* Figma Microsoft Team UI Kit: [Figma link for UI information](https://www.figma.com/community/file/916836509871353159).
+* App submission tips and frequently failed cases – Teams: [Describes tips for a successful Teams store submission and common reasons submissions fail.](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/deploy-and-publish/appsource/prepare/frequently-failed-cases). 
+
