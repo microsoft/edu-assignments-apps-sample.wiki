@@ -2,6 +2,8 @@ We are excited that you will be integrating your app with the new Assignment Flo
 
 The Assignment Integration is built on the **Channel Tabs Apps** in Teams. If you have already built this, you are almost there for supporting assignments. Since we are using a new functionality in Teams called Stage view, there are additional requirements for a JavaScript and Manifest version before enabling this in Assignments. Learn more below.
 
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/microsoft-teams.PNG)
+
 ## Timeline
 We are planning to roll this functionality for Partners Tenants by end of June. This allows you to try this out before we enable the feature for customers at the end of July.
 
@@ -49,6 +51,7 @@ Support content selection in App Setup
 Loading Indicator 
 * If the main content of the page takes some time to load, consider using the Teams Loading Indicator to provide the user feedback. [Show a native loading indicator - Create a content page - Teams | Microsoft Docs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/how-to/create-tab-pages/content-page#show-a-native-loading-indicator) 
 
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/advanced.PNG)
 
 Immersive Reader 
 * Inclusively designed to help people of all abilities with reading. 
@@ -58,7 +61,18 @@ Immersive Reader
 
 Developer Tips 
 * Developer Environment: Using your Microsoft Partner Network (MPN) ID ([sign up here](https://partner.microsoft.com/en-US/) if you don’t have one), use the tool [here](https://cdx.transform.microsoft.com/) to create a EDU Developer Environment: 
-`CDX > "My Environments" tab > Create Tenant button > Microsoft Education Demo Content `
+> "My Environments" tab
+
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/myenvironments.PNG)
+
+> Create Tenant button 
+
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/create-tenant.PNG)
+
+> Microsoft Education Demo Content
+
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/demo-content.PNG)
+
 * Demo Tenant Creation [guide here](https://docs.microsoft.com/en-US/partner-center/mpn-demos).  
 
 Other helpful resources:  
