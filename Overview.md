@@ -1,5 +1,3 @@
-# Welcome to the edu-assignments-apps-sample wiki!
-
 ## Tentative release timeline
 The GA date for Apps in Assignments has been pushed out. We anticipate September 2021 but will notify you as soon as we are advised of a definitive date.
 
