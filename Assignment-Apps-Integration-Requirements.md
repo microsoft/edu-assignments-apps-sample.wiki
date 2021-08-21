@@ -26,7 +26,7 @@ Manifest Support
 * The Manifest Support for the application will need to be 1.6 or newer. 
 * The developer updates the Manifest by resubmitting the app to the store with the updated manifest file. 
 
-App Category in Manifest 
+## App Category in Manifest 
 * The app categories that the App is published under, must include "Learning and Training" (Previously known as "Training and Tutorials").
 
 ![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/category.PNG)
