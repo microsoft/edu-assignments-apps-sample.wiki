@@ -1,4 +1,4 @@
-# My menu
+# Assignment apps Menu
 * [Overview][overview]
 * [Assignment Apps Integration Requirements][requirements]
 
