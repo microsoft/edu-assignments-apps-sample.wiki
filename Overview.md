@@ -1,5 +1,5 @@
 ## How to test
-[Your developer tenant (is Ring 3.6 now)](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/dev-preview/developer-preview-intro#enable-developer-preview) is now enabled with the ability to add Apps to Assignments, you can attach the app by
+[Your developer tenant (is in Ring 3.6 now)](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/dev-preview/developer-preview-intro#enable-developer-preview) is now enabled with the ability to add Apps to Assignments, you can attach the app by
 
 1. Open up Teams (as a Teacher)
 
