@@ -1,8 +1,8 @@
-[Overview][overview]
+# [Overview][overview]
 * [How to test][test]
 * [Known issues][issues]
 
-[Assignment Apps Integration Requirements][requirements]
+# [Assignment Apps Integration Requirements][requirements]
 * [Requirements][requirements]
 * [App category in Manifest][category]
 * [Stage view][stage]
