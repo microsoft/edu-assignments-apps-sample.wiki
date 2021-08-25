@@ -4,9 +4,6 @@ The Assignment Integration is built on the **Channel Tabs Apps** in Teams. If yo
 
 ![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/microsoft-teams.PNG)
 
-## Timeline
-We are planning to roll this functionality for Partners Tenants by end of June. This allows you to try this out before we enable the feature for customers at the end of July.
-
 ## Requirements
 Latest SDK JavaScript Version 
 * The application needs to use SDK 1.9 or newer.  
