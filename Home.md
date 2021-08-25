@@ -1,4 +1,3 @@
-# Assignment apps Menu
 [Overview][overview]
 * [How to test][test]
 * [Known issues][issues]
