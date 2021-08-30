@@ -1,25 +1,7 @@
 ## How to test
 [Your developer tenant (is in Ring 3.6 now)](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/dev-preview/developer-preview-intro#enable-developer-preview) is now enabled with the ability to add Apps to Assignments, you can attach the app by
 
-1. Open up Teams (as a Teacher)
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/login-teacher.PNG)
-
-2. Select the team
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/class-teams.PNG)
-
-3. Open Up Assignments, Create new Assignment
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/create-assignment.PNG)
-
-4. In the Assignments Detail Pane, there is ...More button that will launch the App Store for app selection
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/more.PNG)
-
-5. App Store
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/choose-app.PNG)
+![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/assignmentsappsample.gif)
 
 
 ## Known issues
