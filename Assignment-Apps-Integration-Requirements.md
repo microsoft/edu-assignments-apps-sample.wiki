@@ -47,18 +47,18 @@ Support content selection in App Setup
 * To enable this, the educator should be able to select from his quiz/content as part of the installation process. 
 * The configuration is done on the configuration page here [Create a configuration page - Teams | Microsoft Docs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/how-to/create-tab-pages/configuration-page), where at the end you will get a content url that is shared with the student. 
 
-**Loading Indicator **
+**Loading Indicator**
 * If the main content of the page takes some time to load, consider using the Teams Loading Indicator to provide the user feedback. [Show a native loading indicator - Create a content page - Teams | Microsoft Docs](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/how-to/create-tab-pages/content-page#show-a-native-loading-indicator) 
 
 ![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/advanced.PNG)
 
-**Immersive Reader **
+**Immersive Reader**
 * Inclusively designed to help people of all abilities with reading. 
 * Dyslexia, ADHD, emerging readers, non-native speakers, visual impairments 
 * Already used in Word, OneNote, Teams, Outlook, Forms, Flipgrid and Office Lens.  Today, Immersive Reader is empowering more than 35 million people 
 * [https://aka.ms/ImmersiveReaderforPartners](https://aka.ms/ImmersiveReaderforPartners).
 
-**Developer Tips **
+**Developer Tips**
 * Developer Environment: Using your Microsoft Partner Network (MPN) ID ([sign up here](https://partner.microsoft.com/en-US/) if you don’t have one), use the tool [here](https://cdx.transform.microsoft.com/) to create a EDU Developer Environment: 
 > "My Environments" tab
 
