@@ -7,20 +7,20 @@ The Assignment Integration is built on the **Channel Tabs Apps** in Teams. If yo
 ## Requirements
 Latest SDK JavaScript Version 
 * The application needs to use SDK 1.9 or newer.  
-* For SDK reference information see here 
+* For SDK reference information see [here](https://docs.microsoft.com/en-us/javascript/api/overview/msteams-client?view=msteams-client-js-latest).
 
 Channel Tab App 
 * Only Channel and Groups Tab Apps are supported for Assignments. 
-* Find out more here on how to create Channel and Group Tab Apps. 
+* Find out more [here](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/what-are-tabs?view=msteams-client-js-latest) on how to create Channel and Group Tab Apps. 
 
 Mobile Support 
 * The Assignment Apps will appear on Teams mobile clients. 
 * The setSettings() configuration must have a value for the websiteUrl property. 
-* To ensure optimal user experience, you must follow the guidance for tabs on mobile when creating your tabs. 
-* Apps distributed through the Teams store have a separate approval process for mobile clients. 
+* To ensure optimal user experience, you must follow the [guidance for tabs on mobile](https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/design/tabs-mobile) when creating your tabs. 
+* Apps [distributed through the Teams store](https://docs.microsoft.com/en-us/microsoftteams/platform/concepts/deploy-and-publish/appsource/publish) have a separate approval process for mobile clients. 
 
 Manifest Support 
-* The Manifest Support for the application will need to be 1.6 or newer. 
+* The [Manifest Support](https://docs.microsoft.com/en-us/microsoftteams/platform/resources/schema/manifest-schema?view=msteams-client-js-latest) for the application will need to be 1.6 or newer. 
 * The developer updates the Manifest by resubmitting the app to the store with the updated manifest file. 
 
 ## App Category in Manifest 
