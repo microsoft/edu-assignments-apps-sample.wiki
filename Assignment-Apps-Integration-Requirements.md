@@ -75,6 +75,14 @@ Example contentUrl:
 
 **NOTE: The Assignments context should not be used to infer the identity of the user.  Instead, reference this table to learn more about how to identify the user.**
 
+**Scenario Reference Table**
+
+Documentation for common scenarios:
+| Scenario | Documentation Link |
+| --- | --- |
+| Identify a user | https://docs.microsoft.com/en-us/microsoftteams/platform/tabs/how-to/access-teams-context#get-context-by-using-the-microsoft-teams-javascript-library |
+| Retrieve an auth token on behalf of the user | [SSO documentation](#support-sso) |
+
 **Developer Tips**
 * Developer Environment: Using your Microsoft Partner Network (MPN) ID ([sign up here](https://partner.microsoft.com/en-US/) if you don’t have one), use the tool [here](https://cdx.transform.microsoft.com/) to create a EDU Developer Environment: 
 > "My Environments" tab
