@@ -58,6 +58,23 @@ Support content selection in App Setup
 * Already used in Word, OneNote, Teams, Outlook, Forms, Flipgrid and Office Lens.  Today, Immersive Reader is empowering more than 35 million people 
 * [https://aka.ms/ImmersiveReaderforPartners](https://aka.ms/ImmersiveReaderforPartners).
 
+**Utilize Assignments Context**
+
+Use the Assignments context payload passed within the content URL to intelligently navigate users to the correct location within your app.  The context contains the following properties:
+* classId: The ID of the class.
+* assignmentId: The ID of the assignment.
+* submissionId: The ID of the assignment submission.
+* view: The view in Assignments where the user opened the Teams app from.
+  * Values: AssignmentCreator, AssignmentViewer, SpeedGrader
+* userRole: The role of the user.
+  * Values: teacher, student
+
+Example contentUrl:
+
+`https://www.my-teams-app.com/open?classId=a9b0c265-498b-4c19-a10a-fde468f96a81&assignmentId=244666b4-34e8-4524-a805-041a8e05aee2&submissionId=13b53e7f-c300-be6a-dfbe-c12eb0b1272d&view=SpeedGrader&userRole=teacher`
+
+**NOTE: The Assignments context should not be used to infer the identity of the user.  Instead, reference this table to learn more about how to identify the user.**
+
 **Developer Tips**
 * Developer Environment: Using your Microsoft Partner Network (MPN) ID ([sign up here](https://partner.microsoft.com/en-US/) if you don’t have one), use the tool [here](https://cdx.transform.microsoft.com/) to create a EDU Developer Environment: 
 > "My Environments" tab
