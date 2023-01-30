@@ -83,20 +83,7 @@ Example contentUrl:
 | Query for Assignments data | https://docs.microsoft.com/en-us/graph/api/resources/educationassignment?view=graph-rest-1.0 |
 
 ### Developer Tips
-* Developer Environment: Using your Microsoft Partner Network (MPN) ID ([sign up here](https://partner.microsoft.com/en-US/) if you don’t have one), use the tool [here](https://cdx.transform.microsoft.com/) to create a EDU Developer Environment: 
-> "My Environments" tab
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/myenvironments.PNG)
-
-> Create Tenant button 
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/create-tenant.PNG)
-
-> Microsoft Education Demo Content
-
-![](/microsoft/edu-assignments-apps-sample/blob/main/documentation/demo-content.PNG)
-
-* Demo Tenant Creation [guide here](https://docs.microsoft.com/en-US/partner-center/mpn-demos).  
+* Developer Environment: Using your Microsoft Partner Network (MPN) ID ([sign up here](https://partner.microsoft.com/en-US/) if you don’t have one), follow the steps [here](https://learn.microsoft.com/en-us/graph/msgraph-onboarding-devtenant) to create an EDU Developer tenant. 
 
 ### Other helpful resources:  
 * Figma Microsoft Team UI Kit: [Figma link for UI information](https://www.figma.com/community/file/916836509871353159).
